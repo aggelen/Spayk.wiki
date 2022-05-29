@@ -36,8 +36,13 @@ plot_voltage_traces(d_gE, selected=[1,3,5,7,9])
 ```
 
 Membrane Potentials
+
 ![spayk_stdp_membrane_voltages](https://github.com/aggelen/Spayk/blob/master/static/stdp/scn01_vs.png)
+
 Long Term Potentiation Model
+
 ![spayk_stdp_ltp](https://github.com/aggelen/Spayk/blob/master/static/stdp/scn01_ltps.png)
+
 Change in Synaptic Weights
+
 ![spayk_stdp_dw](https://github.com/aggelen/Spayk/blob/master/static/stdp/scn01_dW.png)

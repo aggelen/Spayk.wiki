@@ -11,6 +11,8 @@ dW = stdp_prototype.calculate_dW(time_diff)
 
 ```
 
+![STDP_curve](https://github.com/aggelen/Spayk/blob/master/static/stdp/stdp_curve.png)
+
 The conductance changes and membrane potentials for selected neurons are shown in the STDP demo for the scenario where 300 pre-synaptic neurons are connected to 1 post-synaptic neuron.
 
 ```

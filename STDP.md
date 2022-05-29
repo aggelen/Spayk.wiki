@@ -27,8 +27,8 @@ stdp0 = STDP(A_plus=0.008, A_minus=0.008*1.10, tau_stdp=20)
 LTPs = stdp0.calculate_LTP(presyn_spike_trains, dt=0.1)
 plot_voltage_traces(LTPs, selected=[1,3,5,7,9])
 
-v, rec_spikes, gE, P, M, gE_bar_update = stdp0.update_weights(presyn_spike_trains, dt=0.1)
-plot_voltage_traces(np.array([v, gE, M]))
+v, post_syn_spike_train, gE, LTP, LTD, d_gE = stdp0.update_weights(presyn_spike_trains, dt=0.1)
+plot_voltage_traces(np.array([v, gE, LTD]))
 
-plot_voltage_traces(gE_bar_update, selected=[1,3,5,7,9])
+plot_voltage_traces(d_gE, selected=[1,3,5,7,9])
 ```
